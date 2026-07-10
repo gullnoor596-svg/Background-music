@@ -1,8 +1,5 @@
 {
-  "popup": true,
-  "title": "Update Notice 🔥",
-  "message": "New Free Fire Bio Added!",
-  "update_button": "Update",
-  "exit_button": "Exit",
-  "update_url": "https://example.com/app.apk"
+ "version":"2.0",
+ "update":true,
+ "apk_url":"https://github.com/USERNAME/REPO/releases/download/v2/app.apk"
 }
