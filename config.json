@@ -1,9 +1,42 @@
+
 {
-  "default_music": "https://github.com/gullnoor596-svg/Background-music/raw/refs/heads/main/LIRANOV%20-%20%D0%93%D1%8E%D1%80%D0%B7%D0%B0.mp3",
-  "loop": true,
+  "app_name": "BD Music Manager",
+  "version": 1,
+  "settings": {
+    "auto_play": true,
+    "loop": true,
+    "shuffle": false,
+    "volume": 0.7,
+    "default_music_id": "music_001"
+  },
   "playlist": [
-    "https://raw.githubusercontent.com/gullnoor596-svg/Background-music/main/LET%20THE%20WORLD%20BURN.mp3",
-    "https://raw.githubusercontent.com/gullnoor596-svg/Background-music/main/music2.mp3",
-    "https://raw.githubusercontent.com/gullnoor596-svg/Background-music/main/music3.mp3"
+    {
+      "id": "music_001",
+      "name": "LIRANOV - Gyurza",
+      "artist": "LIRANOV",
+      "url": "https://github.com/gullnoor596-svg/Background-music/raw/refs/heads/main/LIRANOV%20-%20%D0%93%D1%8E%D1%80%D0%B7%D0%B0.mp3",
+      "enabled": true
+    },
+    {
+      "id": "music_002",
+      "name": "Let The World Burn",
+      "artist": "Unknown",
+      "url": "https://raw.githubusercontent.com/gullnoor596-svg/Background-music/main/LET%20THE%20WORLD%20BURN.mp3",
+      "enabled": true
+    },
+    {
+      "id": "music_003",
+      "name": "Music 2",
+      "artist": "Unknown",
+      "url": "https://raw.githubusercontent.com/gullnoor596-svg/Background-music/main/music2.mp3",
+      "enabled": true
+    },
+    {
+      "id": "music_004",
+      "name": "Music 3",
+      "artist": "Unknown",
+      "url": "https://raw.githubusercontent.com/gullnoor596-svg/Background-music/main/music3.mp3",
+      "enabled": true
+    }
   ]
 }
